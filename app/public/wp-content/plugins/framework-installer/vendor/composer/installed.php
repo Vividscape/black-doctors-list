@@ -1,0 +1,71 @@
+<?php return array(
+    'root' => array(
+        'pretty_version' => '3.1.18',
+        'version' => '3.1.18.0',
+        'type' => 'wordpress-plugin',
+        'install_path' => __DIR__ . '/../../',
+        'aliases' => array(),
+        'reference' => 'a17c50ee682e737010cae98efc20dd1d50e8e0a0',
+        'name' => 'toolset/framework-installer',
+        'dev' => false,
+    ),
+    'versions' => array(
+        'composer/installers' => array(
+            'pretty_version' => 'v1.9.0',
+            'version' => '1.9.0.0',
+            'type' => 'composer-plugin',
+            'install_path' => __DIR__ . '/./installers',
+            'aliases' => array(),
+            'reference' => 'b93bcf0fa1fccb0b7d176b0967d969691cd74cca',
+            'dev_requirement' => false,
+        ),
+        'jakeasmith/http_build_url' => array(
+            'pretty_version' => '1.0.1',
+            'version' => '1.0.1.0',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../jakeasmith/http_build_url',
+            'aliases' => array(),
+            'reference' => '93c273e77cb1edead0cf8bcf8cd2003428e74e37',
+            'dev_requirement' => false,
+        ),
+        'otgs/icons' => array(
+            'pretty_version' => '1.0.2',
+            'version' => '1.0.2.0',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../otgs/icons',
+            'aliases' => array(),
+            'reference' => '4dbce75c1ba493c7d4d2c86f318d2ad10fa4f24b',
+            'dev_requirement' => false,
+        ),
+        'otgs/installer' => array(
+            'pretty_version' => '2.5.3',
+            'version' => '2.5.3.0',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../otgs/installer',
+            'aliases' => array(),
+            'reference' => '5b2bc2bb5fe762d01f76fef0e3b02c0039db65bf',
+            'dev_requirement' => false,
+        ),
+        'roundcube/plugin-installer' => array(
+            'dev_requirement' => false,
+            'replaced' => array(
+                0 => '*',
+            ),
+        ),
+        'shama/baton' => array(
+            'dev_requirement' => false,
+            'replaced' => array(
+                0 => '*',
+            ),
+        ),
+        'toolset/framework-installer' => array(
+            'pretty_version' => '3.1.18',
+            'version' => '3.1.18.0',
+            'type' => 'wordpress-plugin',
+            'install_path' => __DIR__ . '/../../',
+            'aliases' => array(),
+            'reference' => 'a17c50ee682e737010cae98efc20dd1d50e8e0a0',
+            'dev_requirement' => false,
+        ),
+    ),
+);

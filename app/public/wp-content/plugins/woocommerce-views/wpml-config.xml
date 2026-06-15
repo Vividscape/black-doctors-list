@@ -1,0 +1,12 @@
+<wpml-config>
+	<shortcodes>
+		<shortcode>
+			<tag label="Add to cart button">wpv-woo-buy-or-select</tag>
+			<attributes>
+				<attribute label="Simple products: Add to Cart label (shortcode)">add_to_cart_text</attribute>
+				<attribute label="Grouped products: Add to Cart label">group_add_to_cart_text</attribute>
+				<attribute label="External products: Add to Cart label">external_add_to_cart_text</attribute>
+			</attributes>
+		</shortcode>
+	</shortcodes>
+</wpml-config>
